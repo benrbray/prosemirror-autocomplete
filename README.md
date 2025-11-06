@@ -233,12 +233,3 @@ There are a few other packages that offer similar functionality:
 `prosemirror-suggestions` is similar in that it does not provide a UI, if you want a simple UI out of the box you can look at `prosemirror-mentions`. All three of these libraries trigger based on RegExp and leave the decorations in the state. This is similar to how Twitter works, but is undesirable in writing longer documents where you want to dismiss the suggestions with an escape and not see them again in that area.
 
 This library, `prosemirror-autocomplete`, works based on an input rule and then a decoration around the chosen area meaning you can target the suggestion specifically and dismiss it with ease.
-
----
-
-<p style="text-align: center; color: #aaa; padding-top: 50px">
-  Made with love by
-  <a href="https://curvenote.com" target="_blank" style="color: #aaa">
-    <img src="https://curvenote.dev/images/icon.png" style="height: 1em" /> Curvenote
-  </a>
-</p>
