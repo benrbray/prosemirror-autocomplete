@@ -1,7 +1,7 @@
 {
   "name": "@benrbray/prosemirror-autocomplete",
   "private": false,
-  "version": "0.0.0",
+  "version": "1.0.0-rc.0",
   "author": "Benjamin R. Bray",
   "license": "MIT",
   "description": "Autocomplete suggestions for ProseMirror!",
